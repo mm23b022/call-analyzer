@@ -1,0 +1,9 @@
+node_modules/
+.env
+data/
+web/dist/
+*.log
+.vercel/
+
+.vercel
+.env*

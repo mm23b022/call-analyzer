@@ -1,0 +1,81 @@
+{
+  "id": "sample-b-customer-changed-mind",
+  "title": "Customer changes plan",
+  "language": "Tamil and English mix",
+  "expected": "CUSTOMER_RESPONSIBLE",
+  "summary": "Driver is 2 minutes away and ready at the app fare. Customer no longer needs the ride and cancels.",
+  "isSample": true,
+  "audioFile": "sample-b-customer-changed-mind.mp3",
+  "durationSec": 38.09,
+  "note": "SAMPLE DATA: synthetic voices reading a written script. Not a real call.",
+  "transcript": {
+    "language": "Tamil and English mix",
+    "segments": [
+      {
+        "start": 0.94,
+        "end": 3.74,
+        "role": "CUSTOMER",
+        "text": "Hello, auto driver ah? Where are you now?"
+      },
+      {
+        "start": 3.99,
+        "end": 10.86,
+        "role": "DRIVER",
+        "text": "Vanakkam sir. I am at Guindy signal. Two minutes la vandhuduven. Pickup is at Alandur metro, right?"
+      },
+      {
+        "start": 11.19,
+        "end": 15.33,
+        "role": "CUSTOMER",
+        "text": "Yes yes, Alandur metro. Fare is ninety rupees, correct?"
+      },
+      {
+        "start": 15.89,
+        "end": 20.33,
+        "role": "DRIVER",
+        "text": "Correct sir, ninety rupees, same as the app. No problem. I am coming."
+      },
+      {
+        "start": 20.89,
+        "end": 27.57,
+        "role": "CUSTOMER",
+        "text": "Actually wait. My friend just called. He is coming in his bike, he will drop me. So I don't need the auto now."
+      },
+      {
+        "start": 27.84,
+        "end": 31.17,
+        "role": "DRIVER",
+        "text": "Sir, I am almost there. Two minutes only. Are you sure?"
+      },
+      {
+        "start": 31.56,
+        "end": 35.25,
+        "role": "CUSTOMER",
+        "text": "Sorry anna, plan changed. I will cancel from my side."
+      },
+      {
+        "start": 35.8,
+        "end": 37.49,
+        "role": "DRIVER",
+        "text": "Okay sir, no problem."
+      }
+    ],
+    "quality": {
+      "overall": "good",
+      "notes": []
+    }
+  },
+  "booking": {
+    "bookingId": "DEMO-RIDE-1002",
+    "displayedFare": 90,
+    "rideAccepted": "YES",
+    "cancelledBy": "CUSTOMER"
+  },
+  "expectedRootCauses": [
+    "CUSTOMER_CHANGED_MIND",
+    "CUSTOMER_REQUESTED_CANCELLATION"
+  ],
+  "expectedSuggestion": "CUSTOMER",
+  "expectedActual": "CUSTOMER",
+  "expectedPenaltyStatus": "ELIGIBLE"
+}

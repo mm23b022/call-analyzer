@@ -1,0 +1,424 @@
+[
+  {
+    "id": "sample-a-extra-fare",
+    "title": "Driver asks for extra money",
+    "language": "English with some Tamil",
+    "expected": "DRIVER_RESPONSIBLE",
+    "summary": "App fare is ₹180. Driver asks for ₹100 more. Customer refuses and cancels.",
+    "voices": {
+      "DRIVER": "hm_omega",
+      "CUSTOMER": "hf_alpha"
+    },
+    "first": "DRIVER",
+    "lines": [
+      [
+        "DRIVER",
+        "Hello madam, I am your NURA auto driver. I accepted your ride to Velachery."
+      ],
+      [
+        "CUSTOMER",
+        "Yes, hello. I am waiting near the Saidapet bus stop. How long will you take?"
+      ],
+      [
+        "DRIVER",
+        "Five minutes madam. But one thing. App fare is one hundred and eighty rupees, no? You have to give one hundred rupees extra."
+      ],
+      [
+        "CUSTOMER",
+        "Why extra? The app is showing one eighty only. I booked through the app."
+      ],
+      [
+        "DRIVER",
+        "Evening traffic, madam. Velachery side I will come back empty. Two eighty you give, I will come. Otherwise I cannot come."
+      ],
+      [
+        "CUSTOMER",
+        "No, I will pay only what the app shows. That is the fare you accepted."
+      ],
+      [
+        "DRIVER",
+        "Then you cancel madam. I am not coming for one eighty."
+      ],
+      [
+        "CUSTOMER",
+        "Okay, I am cancelling. This is not correct. I will complain."
+      ]
+    ],
+    "booking": {
+      "bookingId": "DEMO-RIDE-1001",
+      "displayedFare": 180,
+      "rideAccepted": "YES",
+      "cancelledBy": "CUSTOMER"
+    },
+    "expectedRootCauses": [
+      "DRIVER_REQUESTED_EXTRA_FARE"
+    ],
+    "expectedSuggestion": "DRIVER",
+    "expectedActual": "CUSTOMER",
+    "expectedPenaltyStatus": "ELIGIBLE"
+  },
+  {
+    "id": "sample-b-customer-changed-mind",
+    "title": "Customer changes plan",
+    "language": "Tamil and English mix",
+    "expected": "CUSTOMER_RESPONSIBLE",
+    "summary": "Driver is 2 minutes away and ready at the app fare. Customer no longer needs the ride and cancels.",
+    "voices": {
+      "DRIVER": "hm_psi",
+      "CUSTOMER": "hm_omega"
+    },
+    "first": "CUSTOMER",
+    "lines": [
+      [
+        "CUSTOMER",
+        "Hello, auto driver ah? Where are you now?"
+      ],
+      [
+        "DRIVER",
+        "Vanakkam sir. I am at Guindy signal. Two minutes la vandhuduven. Pickup is at Alandur metro, right?"
+      ],
+      [
+        "CUSTOMER",
+        "Yes yes, Alandur metro. Fare is ninety rupees, correct?"
+      ],
+      [
+        "DRIVER",
+        "Correct sir, ninety rupees, same as the app. No problem. I am coming."
+      ],
+      [
+        "CUSTOMER",
+        "Actually wait. My friend just called. He is coming in his bike, he will drop me. So I don't need the auto now."
+      ],
+      [
+        "DRIVER",
+        "Sir, I am almost there. Two minutes only. Are you sure?"
+      ],
+      [
+        "CUSTOMER",
+        "Sorry anna, plan changed. I will cancel from my side."
+      ],
+      [
+        "DRIVER",
+        "Okay sir, no problem."
+      ]
+    ],
+    "booking": {
+      "bookingId": "DEMO-RIDE-1002",
+      "displayedFare": 90,
+      "rideAccepted": "YES",
+      "cancelledBy": "CUSTOMER"
+    },
+    "expectedRootCauses": [
+      "CUSTOMER_CHANGED_MIND",
+      "CUSTOMER_REQUESTED_CANCELLATION"
+    ],
+    "expectedSuggestion": "CUSTOMER",
+    "expectedActual": "CUSTOMER",
+    "expectedPenaltyStatus": "ELIGIBLE"
+  },
+  {
+    "id": "sample-c-driver-refuses-destination",
+    "title": "Driver refuses the destination",
+    "language": "Tamil and English mix",
+    "expected": "DRIVER_RESPONSIBLE",
+    "summary": "Driver accepted a ride to Tambaram, then refuses to go there and asks the customer to cancel.",
+    "voices": {
+      "DRIVER": "hf_beta",
+      "CUSTOMER": "hm_psi"
+    },
+    "first": "CUSTOMER",
+    "lines": [
+      [
+        "CUSTOMER",
+        "Hello, I booked the auto to Tambaram. Are you coming?"
+      ],
+      [
+        "DRIVER",
+        "Tambaram ah? Sir, Tambaram side naan varamatten. Too much traffic that side."
+      ],
+      [
+        "CUSTOMER",
+        "But you accepted the ride. The destination was shown in the app before you accepted."
+      ],
+      [
+        "DRIVER",
+        "I saw it late, sir. Change the destination to Guindy, I will drop you at Guindy. From there you take bus."
+      ],
+      [
+        "CUSTOMER",
+        "No, I need to go to Tambaram. Is there any problem with the vehicle?"
+      ],
+      [
+        "DRIVER",
+        "No problem with the vehicle, sir. Battery is full. But I don't want to go there. You cancel and book another auto."
+      ],
+      [
+        "CUSTOMER",
+        "Okay. I will cancel. But you should not accept if you don't want to go."
+      ]
+    ],
+    "booking": null,
+    "expectedRootCauses": [
+      "DRIVER_REFUSED_TO_PROCEED",
+      "DRIVER_REQUESTED_CUSTOMER_TO_CANCEL"
+    ],
+    "expectedSuggestion": "DRIVER",
+    "expectedActual": "UNKNOWN",
+    "expectedPenaltyStatus": "PENDING_VERIFICATION"
+  },
+  {
+    "id": "sample-d-mutual-road-closed",
+    "title": "Road closed, both agree to cancel",
+    "language": "English",
+    "expected": "NEITHER_RESPONSIBLE",
+    "summary": "Police have closed the road because of flooding. Neither can reach the other, so they agree to cancel.",
+    "voices": {
+      "DRIVER": "hm_omega",
+      "CUSTOMER": "hf_beta"
+    },
+    "first": "DRIVER",
+    "lines": [
+      [
+        "DRIVER",
+        "Hello madam, this is your NURA driver. I am trying to reach Kotturpuram, but the police have closed the road near the bridge. There is water on the road."
+      ],
+      [
+        "CUSTOMER",
+        "Yes, I can see it from here. The whole street is flooded. Is there any other way?"
+      ],
+      [
+        "DRIVER",
+        "I tried the other side also, madam. That is also blocked. I cannot reach your pickup point."
+      ],
+      [
+        "CUSTOMER",
+        "I also cannot walk to the main road with this water. It is not safe."
+      ],
+      [
+        "DRIVER",
+        "Then shall we cancel this ride, madam? You can book again when the road opens."
+      ],
+      [
+        "CUSTOMER",
+        "Yes, that is fine. Let us cancel. Thank you for calling and telling me."
+      ],
+      [
+        "DRIVER",
+        "Okay madam, I am cancelling now. Take care."
+      ]
+    ],
+    "booking": {
+      "bookingId": "DEMO-RIDE-1004",
+      "displayedFare": 120,
+      "rideAccepted": "YES",
+      "cancelledBy": "DRIVER"
+    },
+    "expectedRootCauses": [
+      "EXTERNAL_CIRCUMSTANCE",
+      "MUTUAL_AGREEMENT",
+      "SAFETY_CONCERN"
+    ],
+    "expectedSuggestion": "DRIVER",
+    "expectedActual": "DRIVER",
+    "expectedPenaltyStatus": "NOT_APPLICABLE"
+  },
+  {
+    "id": "sample-e-vehicle-breakdown",
+    "title": "Vehicle breaks down on the way",
+    "language": "English with some Tamil",
+    "expected": "NEITHER_RESPONSIBLE",
+    "summary": "The driver's vehicle shows a motor fault on the way. Driver cancels and helps the customer rebook.",
+    "voices": {
+      "DRIVER": "hm_psi",
+      "CUSTOMER": "hf_alpha"
+    },
+    "first": "DRIVER",
+    "lines": [
+      [
+        "DRIVER",
+        "Hello madam, sorry to disturb. I was coming to your pickup at T Nagar, but my vehicle stopped suddenly."
+      ],
+      [
+        "CUSTOMER",
+        "Oh no. What happened?"
+      ],
+      [
+        "DRIVER",
+        "The dashboard is showing motor fault warning, madam. The auto is not moving. I have called the NURA service team."
+      ],
+      [
+        "CUSTOMER",
+        "How long will it take? I have to reach the hospital by eleven."
+      ],
+      [
+        "DRIVER",
+        "Service team said at least forty five minutes. I don't want you to be late, madam. I will cancel this ride so you can book another auto quickly."
+      ],
+      [
+        "CUSTOMER",
+        "Okay, that is better. Please cancel."
+      ],
+      [
+        "DRIVER",
+        "Cancelled, madam. Very sorry for the trouble. Please book again now."
+      ]
+    ],
+    "booking": {
+      "bookingId": "DEMO-RIDE-1005",
+      "displayedFare": 150,
+      "rideAccepted": "YES",
+      "cancelledBy": "DRIVER"
+    },
+    "expectedRootCauses": [
+      "VEHICLE_OR_DRIVER_ISSUE"
+    ],
+    "expectedSuggestion": "DRIVER",
+    "expectedActual": "DRIVER",
+    "expectedPenaltyStatus": "NOT_APPLICABLE"
+  },
+  {
+    "id": "sample-f-unclear-incomplete",
+    "title": "Poor line and cut-off call",
+    "language": "English with some Tamil",
+    "expected": "HUMAN_REVIEW_REQUIRED",
+    "summary": "Heavy noise, overlapping speech and the call cuts off. Both blame each other. Not enough evidence.",
+    "voices": {
+      "DRIVER": "hm_omega",
+      "CUSTOMER": "hm_psi"
+    },
+    "first": "CUSTOMER",
+    "poor": true,
+    "lines": [
+      [
+        "CUSTOMER",
+        "Hello? Hello? Where are you? I have been waiting..."
+      ],
+      [
+        "DRIVER",
+        "I am here only, sir, near the... the gate. I am..."
+      ],
+      [
+        "CUSTOMER",
+        "Which gate? I cannot hear you. You said..."
+      ],
+      [
+        "DRIVER",
+        "Sir, you only told... different location. I came..."
+      ],
+      [
+        "CUSTOMER",
+        "No, I gave the correct... you cancel it, I am not..."
+      ],
+      [
+        "DRIVER",
+        "Why should I cancel, sir? You..."
+      ]
+    ],
+    "booking": null,
+    "expectedRootCauses": [
+      "UNKNOWN",
+      "INCORRECT_PICKUP_LOCATION",
+      "OTHER"
+    ],
+    "expectedSuggestion": null,
+    "expectedActual": "UNKNOWN",
+    "expectedPenaltyStatus": "NOT_APPLICABLE"
+  },
+  {
+    "id": "sample-g-wrong-pickup-overload",
+    "title": "Customer gives wrong pickup and too many people",
+    "language": "Tamil and English mix",
+    "expected": "CUSTOMER_RESPONSIBLE",
+    "summary": "Customer's pin was far from the real pickup and he wants five people in a 3-seat auto. Driver explains the rule. Customer cancels.",
+    "voices": {
+      "DRIVER": "hm_omega",
+      "CUSTOMER": "hm_psi"
+    },
+    "first": "DRIVER",
+    "lines": [
+      [
+        "DRIVER",
+        "Hello sir, I reached the pickup point at Mylapore tank. I am waiting for five minutes. Where are you?"
+      ],
+      [
+        "CUSTOMER",
+        "Oh, that pin is wrong. I am actually in Royapettah, near the clock tower. Come here."
+      ],
+      [
+        "DRIVER",
+        "Sir, Royapettah is four kilometres from here. You need to change the pickup in the app, then I can come."
+      ],
+      [
+        "CUSTOMER",
+        "Just come, why app? Also we are five people with luggage. All can adjust in the back."
+      ],
+      [
+        "DRIVER",
+        "Sorry sir, maximum three passengers only. That is NURA rule, for safety. Five people I cannot take."
+      ],
+      [
+        "CUSTOMER",
+        "Then what use? Forget it, I am cancelling."
+      ],
+      [
+        "DRIVER",
+        "Okay sir. You can book a bigger vehicle for five people."
+      ]
+    ],
+    "booking": {
+      "bookingId": "DEMO-RIDE-1007",
+      "displayedFare": 110,
+      "rideAccepted": "YES",
+      "cancelledBy": "CUSTOMER"
+    },
+    "expectedRootCauses": [
+      "INCORRECT_PICKUP_LOCATION",
+      "CUSTOMER_REQUESTED_CANCELLATION",
+      "OTHER"
+    ],
+    "expectedSuggestion": "CUSTOMER",
+    "expectedActual": "CUSTOMER",
+    "expectedPenaltyStatus": "ELIGIBLE"
+  },
+  {
+    "id": "sample-h-customer-asks-to-wait",
+    "title": "Customer asks driver to wait 15 minutes",
+    "language": "English with some Tamil",
+    "expected": "CUSTOMER_RESPONSIBLE",
+    "summary": "Driver says he has reached the pickup. Customer asks him to wait 10 to 15 more minutes. Driver says that is too long. Customer says she will cancel. No booking record.",
+    "voices": {
+      "DRIVER": "hm_psi",
+      "CUSTOMER": "hf_beta"
+    },
+    "first": "DRIVER",
+    "lines": [
+      [
+        "DRIVER",
+        "Hello madam, auto driver speaking. I have reached the location. Velachery bus stand near, the pickup point."
+      ],
+      [
+        "CUSTOMER",
+        "Oh okay. Anna, can you wait for another ten to fifteen minutes? I am still getting ready."
+      ],
+      [
+        "DRIVER",
+        "Madam, ten to fifteen minutes is too much. I have other rides also."
+      ],
+      [
+        "CUSTOMER",
+        "Then I will cancel. I will book again later."
+      ],
+      [
+        "DRIVER",
+        "Okay madam."
+      ]
+    ],
+    "booking": null,
+    "expectedRootCauses": [
+      "CUSTOMER_REQUESTED_ADDITIONAL_WAITING_TIME"
+    ],
+    "expectedSuggestion": "CUSTOMER",
+    "expectedActual": "UNKNOWN",
+    "expectedPenaltyStatus": "PENDING_VERIFICATION"
+  }
+]

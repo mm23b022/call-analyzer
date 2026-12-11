@@ -1,0 +1,76 @@
+{
+  "id": "sample-g-wrong-pickup-overload",
+  "title": "Customer gives wrong pickup and too many people",
+  "language": "Tamil and English mix",
+  "expected": "CUSTOMER_RESPONSIBLE",
+  "summary": "Customer's pin was far from the real pickup and he wants five people in a 3-seat auto. Driver explains the rule. Customer cancels.",
+  "isSample": true,
+  "audioFile": "sample-g-wrong-pickup-overload.mp3",
+  "durationSec": 40.07,
+  "note": "SAMPLE DATA: synthetic voices reading a written script. Not a real call.",
+  "transcript": {
+    "language": "Tamil and English mix",
+    "segments": [
+      {
+        "start": 0.9,
+        "end": 6.85,
+        "role": "DRIVER",
+        "text": "Hello sir, I reached the pickup point at Mylapore tank. I am waiting for five minutes. Where are you?"
+      },
+      {
+        "start": 7.33,
+        "end": 12.64,
+        "role": "CUSTOMER",
+        "text": "Oh, that pin is wrong. I am actually in Royapettah, near the clock tower. Come here."
+      },
+      {
+        "start": 12.91,
+        "end": 19.01,
+        "role": "DRIVER",
+        "text": "Sir, Royapettah is four kilometres from here. You need to change the pickup in the app, then I can come."
+      },
+      {
+        "start": 19.59,
+        "end": 25.16,
+        "role": "CUSTOMER",
+        "text": "Just come, why app? Also we are five people with luggage. All can adjust in the back."
+      },
+      {
+        "start": 25.75,
+        "end": 32.53,
+        "role": "DRIVER",
+        "text": "Sorry sir, maximum three passengers only. That is NURA rule, for safety. Five people I cannot take."
+      },
+      {
+        "start": 33.11,
+        "end": 35.77,
+        "role": "CUSTOMER",
+        "text": "Then what use? Forget it, I am cancelling."
+      },
+      {
+        "start": 36.09,
+        "end": 39.48,
+        "role": "DRIVER",
+        "text": "Okay sir. You can book a bigger vehicle for five people."
+      }
+    ],
+    "quality": {
+      "overall": "good",
+      "notes": []
+    }
+  },
+  "booking": {
+    "bookingId": "DEMO-RIDE-1007",
+    "displayedFare": 110,
+    "rideAccepted": "YES",
+    "cancelledBy": "CUSTOMER"
+  },
+  "expectedRootCauses": [
+    "INCORRECT_PICKUP_LOCATION",
+    "CUSTOMER_REQUESTED_CANCELLATION",
+    "OTHER"
+  ],
+  "expectedSuggestion": "CUSTOMER",
+  "expectedActual": "CUSTOMER",
+  "expectedPenaltyStatus": "ELIGIBLE"
+}

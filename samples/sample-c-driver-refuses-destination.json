@@ -1,0 +1,70 @@
+{
+  "id": "sample-c-driver-refuses-destination",
+  "title": "Driver refuses the destination",
+  "language": "Tamil and English mix",
+  "expected": "DRIVER_RESPONSIBLE",
+  "summary": "Driver accepted a ride to Tambaram, then refuses to go there and asks the customer to cancel.",
+  "isSample": true,
+  "audioFile": "sample-c-driver-refuses-destination.mp3",
+  "durationSec": 36.83,
+  "note": "SAMPLE DATA: synthetic voices reading a written script. Not a real call.",
+  "transcript": {
+    "language": "Tamil and English mix",
+    "segments": [
+      {
+        "start": 1.19,
+        "end": 4.31,
+        "role": "CUSTOMER",
+        "text": "Hello, I booked the auto to Tambaram. Are you coming?"
+      },
+      {
+        "start": 4.75,
+        "end": 9.1,
+        "role": "DRIVER",
+        "text": "Tambaram ah? Sir, Tambaram side naan varamatten. Too much traffic that side."
+      },
+      {
+        "start": 9.47,
+        "end": 14.69,
+        "role": "CUSTOMER",
+        "text": "But you accepted the ride. The destination was shown in the app before you accepted."
+      },
+      {
+        "start": 15.15,
+        "end": 20.78,
+        "role": "DRIVER",
+        "text": "I saw it late, sir. Change the destination to Guindy, I will drop you at Guindy. From there you take bus."
+      },
+      {
+        "start": 21.34,
+        "end": 25.71,
+        "role": "CUSTOMER",
+        "text": "No, I need to go to Tambaram. Is there any problem with the vehicle?"
+      },
+      {
+        "start": 26.02,
+        "end": 31.95,
+        "role": "DRIVER",
+        "text": "No problem with the vehicle, sir. Battery is full. But I don't want to go there. You cancel and book another auto."
+      },
+      {
+        "start": 32.27,
+        "end": 36.23,
+        "role": "CUSTOMER",
+        "text": "Okay. I will cancel. But you should not accept if you don't want to go."
+      }
+    ],
+    "quality": {
+      "overall": "good",
+      "notes": []
+    }
+  },
+  "booking": null,
+  "expectedRootCauses": [
+    "DRIVER_REFUSED_TO_PROCEED",
+    "DRIVER_REQUESTED_CUSTOMER_TO_CANCEL"
+  ],
+  "expectedSuggestion": "DRIVER",
+  "expectedActual": "UNKNOWN",
+  "expectedPenaltyStatus": "PENDING_VERIFICATION"
+}

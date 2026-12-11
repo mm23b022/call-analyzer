@@ -1,0 +1,57 @@
+{
+  "id": "sample-h-customer-asks-to-wait",
+  "title": "Customer asks driver to wait 15 minutes",
+  "language": "English with some Tamil",
+  "expected": "CUSTOMER_RESPONSIBLE",
+  "summary": "Driver says he has reached the pickup. Customer asks him to wait 10 to 15 more minutes. Driver says that is too long. Customer says she will cancel. No booking record.",
+  "booking": null,
+  "expectedRootCauses": [
+    "CUSTOMER_REQUESTED_ADDITIONAL_WAITING_TIME"
+  ],
+  "expectedSuggestion": "CUSTOMER",
+  "expectedActual": "UNKNOWN",
+  "expectedPenaltyStatus": "PENDING_VERIFICATION",
+  "isSample": true,
+  "audioFile": "sample-h-customer-asks-to-wait.mp3",
+  "durationSec": 22.46,
+  "note": "SAMPLE DATA: synthetic voices reading a written script. Not a real call.",
+  "transcript": {
+    "language": "English with some Tamil",
+    "segments": [
+      {
+        "start": 0.98,
+        "end": 7.74,
+        "role": "DRIVER",
+        "text": "Hello madam, auto driver speaking. I have reached the location. Velachery bus stand near, the pickup point."
+      },
+      {
+        "start": 8.12,
+        "end": 12.9,
+        "role": "CUSTOMER",
+        "text": "Oh okay. Anna, can you wait for another ten to fifteen minutes? I am still getting ready."
+      },
+      {
+        "start": 13.35,
+        "end": 17.47,
+        "role": "DRIVER",
+        "text": "Madam, ten to fifteen minutes is too much. I have other rides also."
+      },
+      {
+        "start": 17.98,
+        "end": 20.49,
+        "role": "CUSTOMER",
+        "text": "Then I will cancel. I will book again later."
+      },
+      {
+        "start": 20.81,
+        "end": 21.88,
+        "role": "DRIVER",
+        "text": "Okay madam."
+      }
+    ],
+    "quality": {
+      "overall": "good",
+      "notes": []
+    }
+  }
+}

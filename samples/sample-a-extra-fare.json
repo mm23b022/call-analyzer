@@ -1,0 +1,80 @@
+{
+  "id": "sample-a-extra-fare",
+  "title": "Driver asks for extra money",
+  "language": "English with some Tamil",
+  "expected": "DRIVER_RESPONSIBLE",
+  "summary": "App fare is ₹180. Driver asks for ₹100 more. Customer refuses and cancels.",
+  "isSample": true,
+  "audioFile": "sample-a-extra-fare.mp3",
+  "durationSec": 45.86,
+  "note": "SAMPLE DATA: synthetic voices reading a written script. Not a real call.",
+  "transcript": {
+    "language": "English with some Tamil",
+    "segments": [
+      {
+        "start": 0.98,
+        "end": 6.1,
+        "role": "DRIVER",
+        "text": "Hello madam, I am your NURA auto driver. I accepted your ride to Velachery."
+      },
+      {
+        "start": 6.48,
+        "end": 11.17,
+        "role": "CUSTOMER",
+        "text": "Yes, hello. I am waiting near the Saidapet bus stop. How long will you take?"
+      },
+      {
+        "start": 11.62,
+        "end": 19.24,
+        "role": "DRIVER",
+        "text": "Five minutes madam. But one thing. App fare is one hundred and eighty rupees, no? You have to give one hundred rupees extra."
+      },
+      {
+        "start": 19.75,
+        "end": 24.14,
+        "role": "CUSTOMER",
+        "text": "Why extra? The app is showing one eighty only. I booked through the app."
+      },
+      {
+        "start": 24.46,
+        "end": 32.16,
+        "role": "DRIVER",
+        "text": "Evening traffic, madam. Velachery side I will come back empty. Two eighty you give, I will come. Otherwise I cannot come."
+      },
+      {
+        "start": 32.61,
+        "end": 36.99,
+        "role": "CUSTOMER",
+        "text": "No, I will pay only what the app shows. That is the fare you accepted."
+      },
+      {
+        "start": 37.42,
+        "end": 40.79,
+        "role": "DRIVER",
+        "text": "Then you cancel madam. I am not coming for one eighty."
+      },
+      {
+        "start": 41.25,
+        "end": 45.29,
+        "role": "CUSTOMER",
+        "text": "Okay, I am cancelling. This is not correct. I will complain."
+      }
+    ],
+    "quality": {
+      "overall": "good",
+      "notes": []
+    }
+  },
+  "booking": {
+    "bookingId": "DEMO-RIDE-1001",
+    "displayedFare": 180,
+    "rideAccepted": "YES",
+    "cancelledBy": "CUSTOMER"
+  },
+  "expectedRootCauses": [
+    "DRIVER_REQUESTED_EXTRA_FARE"
+  ],
+  "expectedSuggestion": "DRIVER",
+  "expectedActual": "CUSTOMER",
+  "expectedPenaltyStatus": "ELIGIBLE"
+}

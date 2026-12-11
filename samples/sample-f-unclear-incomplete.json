@@ -1,0 +1,68 @@
+{
+  "id": "sample-f-unclear-incomplete",
+  "title": "Poor line and cut-off call",
+  "language": "English with some Tamil",
+  "expected": "HUMAN_REVIEW_REQUIRED",
+  "summary": "Heavy noise, overlapping speech and the call cuts off. Both blame each other. Not enough evidence.",
+  "isSample": true,
+  "audioFile": "sample-f-unclear-incomplete.mp3",
+  "durationSec": 14.4,
+  "note": "SAMPLE DATA: synthetic voices reading a written script. Not a real call.",
+  "transcript": {
+    "language": "English with some Tamil",
+    "segments": [
+      {
+        "start": 1.12,
+        "end": 3.89,
+        "role": "CUSTOMER",
+        "text": "Hello? Hello? Where are you? I have been waiting..."
+      },
+      {
+        "start": 3.42,
+        "end": 6.49,
+        "role": "DRIVER",
+        "text": "I am here only, sir, near the... the gate. I am..."
+      },
+      {
+        "start": 5.87,
+        "end": 8.2,
+        "role": "CUSTOMER",
+        "text": "Which gate? I cannot hear you. You said..."
+      },
+      {
+        "start": 7.6,
+        "end": 10.84,
+        "role": "DRIVER",
+        "text": "Sir, you only told... different location. I came..."
+      },
+      {
+        "start": 10.43,
+        "end": 13.71,
+        "role": "CUSTOMER",
+        "text": "No, I gave the correct... you cancel it, I am not..."
+      },
+      {
+        "start": 13.29,
+        "end": 14.32,
+        "role": "DRIVER",
+        "text": "Why should I cancel, sir? —"
+      }
+    ],
+    "quality": {
+      "overall": "poor",
+      "notes": [
+        "Overlapping speech",
+        "Call drops before the end"
+      ]
+    }
+  },
+  "booking": null,
+  "expectedRootCauses": [
+    "UNKNOWN",
+    "INCORRECT_PICKUP_LOCATION",
+    "OTHER"
+  ],
+  "expectedSuggestion": null,
+  "expectedActual": "UNKNOWN",
+  "expectedPenaltyStatus": "NOT_APPLICABLE"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "sample-e-vehicle-breakdown",
+  "title": "Vehicle breaks down on the way",
+  "language": "English with some Tamil",
+  "expected": "NEITHER_RESPONSIBLE",
+  "summary": "The driver's vehicle shows a motor fault on the way. Driver cancels and helps the customer rebook.",
+  "isSample": true,
+  "audioFile": "sample-e-vehicle-breakdown.mp3",
+  "durationSec": 37.73,
+  "note": "SAMPLE DATA: synthetic voices reading a written script. Not a real call.",
+  "transcript": {
+    "language": "English with some Tamil",
+    "segments": [
+      {
+        "start": 0.94,
+        "end": 7.26,
+        "role": "DRIVER",
+        "text": "Hello madam, sorry to disturb. I was coming to your pickup at T Nagar, but my vehicle stopped suddenly."
+      },
+      {
+        "start": 7.68,
+        "end": 9.14,
+        "role": "CUSTOMER",
+        "text": "Oh no. What happened?"
+      },
+      {
+        "start": 9.5,
+        "end": 16.67,
+        "role": "DRIVER",
+        "text": "The dashboard is showing motor fault warning, madam. The auto is not moving. I have called the NURA service team."
+      },
+      {
+        "start": 17.16,
+        "end": 20.89,
+        "role": "CUSTOMER",
+        "text": "How long will it take? I have to reach the hospital by eleven."
+      },
+      {
+        "start": 21.39,
+        "end": 29.93,
+        "role": "DRIVER",
+        "text": "Service team said at least forty five minutes. I don't want you to be late, madam. I will cancel this ride so you can book another auto quickly."
+      },
+      {
+        "start": 30.48,
+        "end": 32.87,
+        "role": "CUSTOMER",
+        "text": "Okay, that is better. Please cancel."
+      },
+      {
+        "start": 33.26,
+        "end": 37.14,
+        "role": "DRIVER",
+        "text": "Cancelled, madam. Very sorry for the trouble. Please book again now."
+      }
+    ],
+    "quality": {
+      "overall": "good",
+      "notes": []
+    }
+  },
+  "booking": {
+    "bookingId": "DEMO-RIDE-1005",
+    "displayedFare": 150,
+    "rideAccepted": "YES",
+    "cancelledBy": "DRIVER"
+  },
+  "expectedRootCauses": [
+    "VEHICLE_OR_DRIVER_ISSUE"
+  ],
+  "expectedSuggestion": "DRIVER",
+  "expectedActual": "DRIVER",
+  "expectedPenaltyStatus": "NOT_APPLICABLE"
+}

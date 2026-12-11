@@ -1,0 +1,131 @@
+[
+  {
+    "id": "sample-a-extra-fare",
+    "title": "Driver asks for extra money",
+    "language": "English with some Tamil",
+    "expected": "DRIVER_RESPONSIBLE",
+    "summary": "App fare is ₹180. Driver asks for ₹100 more. Customer refuses and cancels.",
+    "durationSec": 45.86,
+    "booking": {
+      "bookingId": "DEMO-RIDE-1001",
+      "displayedFare": 180,
+      "rideAccepted": "YES",
+      "cancelledBy": "CUSTOMER"
+    },
+    "expectedRootCauses": [
+      "DRIVER_REQUESTED_EXTRA_FARE"
+    ]
+  },
+  {
+    "id": "sample-b-customer-changed-mind",
+    "title": "Customer changes plan",
+    "language": "Tamil and English mix",
+    "expected": "CUSTOMER_RESPONSIBLE",
+    "summary": "Driver is 2 minutes away and ready at the app fare. Customer no longer needs the ride and cancels.",
+    "durationSec": 38.09,
+    "booking": {
+      "bookingId": "DEMO-RIDE-1002",
+      "displayedFare": 90,
+      "rideAccepted": "YES",
+      "cancelledBy": "CUSTOMER"
+    },
+    "expectedRootCauses": [
+      "CUSTOMER_CHANGED_MIND",
+      "CUSTOMER_REQUESTED_CANCELLATION"
+    ]
+  },
+  {
+    "id": "sample-c-driver-refuses-destination",
+    "title": "Driver refuses the destination",
+    "language": "Tamil and English mix",
+    "expected": "DRIVER_RESPONSIBLE",
+    "summary": "Driver accepted a ride to Tambaram, then refuses to go there and asks the customer to cancel.",
+    "durationSec": 36.83,
+    "booking": null,
+    "expectedRootCauses": [
+      "DRIVER_REFUSED_TO_PROCEED",
+      "DRIVER_REQUESTED_CUSTOMER_TO_CANCEL"
+    ]
+  },
+  {
+    "id": "sample-d-mutual-road-closed",
+    "title": "Road closed, both agree to cancel",
+    "language": "English",
+    "expected": "NEITHER_RESPONSIBLE",
+    "summary": "Police have closed the road because of flooding. Neither can reach the other, so they agree to cancel.",
+    "durationSec": 38.95,
+    "booking": {
+      "bookingId": "DEMO-RIDE-1004",
+      "displayedFare": 120,
+      "rideAccepted": "YES",
+      "cancelledBy": "DRIVER"
+    },
+    "expectedRootCauses": [
+      "EXTERNAL_CIRCUMSTANCE",
+      "MUTUAL_AGREEMENT",
+      "SAFETY_CONCERN"
+    ]
+  },
+  {
+    "id": "sample-e-vehicle-breakdown",
+    "title": "Vehicle breaks down on the way",
+    "language": "English with some Tamil",
+    "expected": "NEITHER_RESPONSIBLE",
+    "summary": "The driver's vehicle shows a motor fault on the way. Driver cancels and helps the customer rebook.",
+    "durationSec": 37.73,
+    "booking": {
+      "bookingId": "DEMO-RIDE-1005",
+      "displayedFare": 150,
+      "rideAccepted": "YES",
+      "cancelledBy": "DRIVER"
+    },
+    "expectedRootCauses": [
+      "VEHICLE_OR_DRIVER_ISSUE"
+    ]
+  },
+  {
+    "id": "sample-f-unclear-incomplete",
+    "title": "Poor line and cut-off call",
+    "language": "English with some Tamil",
+    "expected": "HUMAN_REVIEW_REQUIRED",
+    "summary": "Heavy noise, overlapping speech and the call cuts off. Both blame each other. Not enough evidence.",
+    "durationSec": 14.4,
+    "booking": null,
+    "expectedRootCauses": [
+      "UNKNOWN",
+      "INCORRECT_PICKUP_LOCATION",
+      "OTHER"
+    ]
+  },
+  {
+    "id": "sample-g-wrong-pickup-overload",
+    "title": "Customer gives wrong pickup and too many people",
+    "language": "Tamil and English mix",
+    "expected": "CUSTOMER_RESPONSIBLE",
+    "summary": "Customer's pin was far from the real pickup and he wants five people in a 3-seat auto. Driver explains the rule. Customer cancels.",
+    "durationSec": 40.07,
+    "booking": {
+      "bookingId": "DEMO-RIDE-1007",
+      "displayedFare": 110,
+      "rideAccepted": "YES",
+      "cancelledBy": "CUSTOMER"
+    },
+    "expectedRootCauses": [
+      "INCORRECT_PICKUP_LOCATION",
+      "CUSTOMER_REQUESTED_CANCELLATION",
+      "OTHER"
+    ]
+  },
+  {
+    "id": "sample-h-customer-asks-to-wait",
+    "title": "Customer asks driver to wait 15 minutes",
+    "language": "English with some Tamil",
+    "expected": "CUSTOMER_RESPONSIBLE",
+    "summary": "Driver says he has reached the pickup. Customer asks him to wait 10 to 15 more minutes. Driver says that is too long. Customer says she will cancel. No booking record.",
+    "durationSec": 22.46,
+    "booking": null,
+    "expectedRootCauses": [
+      "CUSTOMER_REQUESTED_ADDITIONAL_WAITING_TIME"
+    ]
+  }
+]

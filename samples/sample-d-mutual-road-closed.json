@@ -1,0 +1,76 @@
+{
+  "id": "sample-d-mutual-road-closed",
+  "title": "Road closed, both agree to cancel",
+  "language": "English",
+  "expected": "NEITHER_RESPONSIBLE",
+  "summary": "Police have closed the road because of flooding. Neither can reach the other, so they agree to cancel.",
+  "isSample": true,
+  "audioFile": "sample-d-mutual-road-closed.mp3",
+  "durationSec": 38.95,
+  "note": "SAMPLE DATA: synthetic voices reading a written script. Not a real call.",
+  "transcript": {
+    "language": "English",
+    "segments": [
+      {
+        "start": 1.03,
+        "end": 10.25,
+        "role": "DRIVER",
+        "text": "Hello madam, this is your NURA driver. I am trying to reach Kotturpuram, but the police have closed the road near the bridge. There is water on the road."
+      },
+      {
+        "start": 10.53,
+        "end": 14.76,
+        "role": "CUSTOMER",
+        "text": "Yes, I can see it from here. The whole street is flooded. Is there any other way?"
+      },
+      {
+        "start": 15.28,
+        "end": 20.89,
+        "role": "DRIVER",
+        "text": "I tried the other side also, madam. That is also blocked. I cannot reach your pickup point."
+      },
+      {
+        "start": 21.3,
+        "end": 25.14,
+        "role": "CUSTOMER",
+        "text": "I also cannot walk to the main road with this water. It is not safe."
+      },
+      {
+        "start": 25.67,
+        "end": 30.41,
+        "role": "DRIVER",
+        "text": "Then shall we cancel this ride, madam? You can book again when the road opens."
+      },
+      {
+        "start": 30.97,
+        "end": 34.88,
+        "role": "CUSTOMER",
+        "text": "Yes, that is fine. Let us cancel. Thank you for calling and telling me."
+      },
+      {
+        "start": 35.37,
+        "end": 38.35,
+        "role": "DRIVER",
+        "text": "Okay madam, I am cancelling now. Take care."
+      }
+    ],
+    "quality": {
+      "overall": "good",
+      "notes": []
+    }
+  },
+  "booking": {
+    "bookingId": "DEMO-RIDE-1004",
+    "displayedFare": 120,
+    "rideAccepted": "YES",
+    "cancelledBy": "DRIVER"
+  },
+  "expectedRootCauses": [
+    "EXTERNAL_CIRCUMSTANCE",
+    "MUTUAL_AGREEMENT",
+    "SAFETY_CONCERN"
+  ],
+  "expectedSuggestion": "DRIVER",
+  "expectedActual": "DRIVER",
+  "expectedPenaltyStatus": "NOT_APPLICABLE"
+}

@@ -1,0 +1,31 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource/noto-sans-tamil/400.css';
+@import '@fontsource/noto-sans-tamil/600.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { min-height: 100%; }
+body {
+  @apply bg-bg text-ink antialiased;
+  background-image: radial-gradient(900px 420px at 50% -120px, rgba(0, 208, 132, 0.07), transparent 70%);
+  background-repeat: no-repeat;
+}
+* { min-width: 0; }
+::selection { background: rgba(0, 208, 132, 0.25); }
+
+@layer components {
+  .panel { @apply rounded-2xl border border-line bg-card; }
+  .btn { @apply inline-flex min-h-[44px] select-none items-center justify-center gap-2 rounded-xl px-4 text-sm font-semibold transition disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-em text-[#04140C] shadow-[0_10px_30px_-12px_rgba(0,208,132,0.7)] hover:bg-[#19DB93] disabled:bg-em-mute disabled:text-ink-2 disabled:shadow-none; }
+  .btn-ghost { @apply btn border border-line bg-transparent text-ink hover:border-em/50; }
+  .btn-link { @apply inline-flex items-center gap-1.5 text-sm font-medium text-ink-2 transition hover:text-em; }
+  .field { @apply h-11 w-full rounded-xl border border-line bg-bg-2 px-3 text-sm text-ink outline-none placeholder:text-ink-2/60 focus:border-em/60; }
+  .eyebrow { @apply text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-2; }
+}
+
+*:focus-visible { outline: 2px solid rgba(0, 208, 132, 0.7); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
